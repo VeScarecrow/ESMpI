@@ -1,0 +1,2 @@
+﻿encoder,pka_set,split,outer_folds,inner_folds,starts,sweeps,cv10_rmse,cv10_mae,cv10_r2,cv10_outlier,cv_full_search,test_rmse,test_mae,test_r2,test_outlier,w_D,w_E,w_H,w_K,w_C,w_Y,w_R
+ESM2-650M,DTASelect,pidb,10,5,6,2,0.8282842780942234,0.5700092583312528,0.6255899497072903,0.3947095435684647,0.827829998578778,0.8271067785472535,0.5850230056138733,0.6187887782094456,0.4065656565656566,0.125,2.0,0.25,0.0625,2.0,0.03125,8.0

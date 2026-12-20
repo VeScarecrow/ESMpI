@@ -1,0 +1,2 @@
+﻿encoder,pka_set,split,outer_folds,inner_folds,starts,sweeps,cv10_rmse,cv10_mae,cv10_r2,cv10_outlier,cv_full_search,test_rmse,test_mae,test_r2,test_outlier,w_D,w_E,w_H,w_K,w_C,w_Y,w_R
+ESM2-650M,Grimsley,pidb,10,5,6,2,0.8695155279112877,0.6100426166729074,0.5873865826502418,0.4237551867219917,0.8679502832270449,0.8665678765480823,0.6204309541869214,0.5815460343399284,0.4595959595959596,0.015625,1.0,2.0,0.5,2.0,0.015625,1.0

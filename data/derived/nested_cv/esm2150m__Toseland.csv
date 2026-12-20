@@ -1,0 +1,2 @@
+﻿encoder,pka_set,split,outer_folds,inner_folds,starts,sweeps,cv10_rmse,cv10_mae,cv10_r2,cv10_outlier,cv_full_search,test_rmse,test_mae,test_r2,test_outlier,w_D,w_E,w_H,w_K,w_C,w_Y,w_R
+ESM2-150M,Toseland,pidb,10,5,6,2,0.844907125409638,0.5821075293562223,0.6104110705845868,0.40145228215767637,0.8427700513319782,0.8328404055016582,0.5975808717928545,0.6134852336819994,0.43434343434343436,0.25,1.0,2.0,0.5,2.0,0.015625,1.0

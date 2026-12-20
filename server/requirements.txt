@@ -1,0 +1,7 @@
+﻿# ESMpI runtime dependencies (CPU-only, works on Windows and Linux).
+# No torch / transformers / scikit-learn needed at runtime.
+numpy>=1.26,<3
+onnxruntime>=1.19
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.5

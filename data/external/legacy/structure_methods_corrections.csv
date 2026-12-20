@@ -1,0 +1,12 @@
+track,seq_no,global_idx,pI_DeepKa_AF2,pI_PropKa_AF2,status,route
+test581,164,87,3.9416608983521484,4.377444889182414,corrected,remapped from test581/476 (v2)
+test581,476,503,4.054235344600839,4.332640227186827,corrected,remapped from test581/164 (v2)
+test581,421,222,5.9517436601543325,6.075822065560223,corrected,remapped from test581/422 (v2)
+test581,422,242,6.7564427763143176,6.579440952720099,corrected,remapped from test581/421 (v2)
+test581,506,209,5.983755733288126,6.277483345795826,corrected,remapped from test581/277 (af)
+test581,111,327,5.212631742570738,5.458600376643083,corrected,remapped from test581/461 (af)
+test581,123,281,7.361830042803809,7.926173889159478,corrected,remapped from test581/123 (v2)
+train75,308,888,8.034939039457887,8.002213361823644,corrected,remapped from train75/308 (train75)
+train75,1668,2248,7.042882851084528,7.326765030928125,corrected,remapped from train75/1668 (train75)
+test581,277,130,,,unavailable,no structure for this sequence in the frozen snapshot
+test581,461,531,,,unavailable,no structure for this sequence in the frozen snapshot

@@ -1,0 +1,10 @@
+# BUILD-TIME ONLY. Not needed to run the server and never installed in the
+# Docker image. Used once by tools/build_assets.py to export ONNX models and
+# the SVR parameter bundle.
+torch
+transformers
+onnx
+onnxruntime
+scikit-learn
+pandas
+scipy

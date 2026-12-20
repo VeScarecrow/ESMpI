@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Server ONNX assets (fp32 ~566 MB, int8 ~144 MB) exceed GitHub's 100 MB
+# per-file limit. They are NOT committed; they ship as GitHub Release assets.
+# Run server/tools/fetch_assets.py (or download manually) before starting the
+# server. The Python API and Benchmark/ do NOT need them: they use the bundled
+# per-type embeddings under data/external/ (each < 100 MB, committed normally).
+server/assets/*.onnx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Benchmark: the reference in expected/ is committed; output/ is your own run.
+Benchmark/output/

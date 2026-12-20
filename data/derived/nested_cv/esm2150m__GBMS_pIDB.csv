@@ -1,0 +1,2 @@
+encoder,pka_set,split,outer_folds,inner_folds,starts,sweeps,cv10_rmse,cv10_mae,cv10_r2,cv10_outlier,cv_full_search,test_rmse,test_mae,test_r2,test_outlier,w_D,w_E,w_H,w_K,w_C,w_Y,w_R
+ESM2-150M,GBMS (pIDB),pidb,10,5,6,2,0.8059042155872101,0.5517252421101889,0.6455495622065739,0.3848547717842324,0.7972352077558019,0.8159862999699219,0.5811941552883643,0.6289706625721693,0.4116161616161616,0.015625,1.0,1.0,0.5,1.0,0.015625,4.0

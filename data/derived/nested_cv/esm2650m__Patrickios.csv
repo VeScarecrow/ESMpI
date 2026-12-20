@@ -1,0 +1,2 @@
+﻿encoder,pka_set,split,outer_folds,inner_folds,starts,sweeps,cv10_rmse,cv10_mae,cv10_r2,cv10_outlier,cv_full_search,test_rmse,test_mae,test_r2,test_outlier,w_D,w_E,w_H,w_K,w_C,w_Y,w_R
+ESM2-650M,Patrickios,pidb,10,5,6,2,1.1078631799257177,0.7242637599378892,0.3301756681683088,0.4470954356846473,1.1218527324178744,1.0834989035298976,0.7418562620164675,0.34581667673817296,0.494949494949495,2.0,2.0,0.25,0.0625,2.0,2.0,0.0625
