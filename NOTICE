@@ -1,0 +1,36 @@
+Third-party attributions
+========================
+
+ESMpI itself is released under the MIT License (see LICENSE). The components and
+data sources below are third-party work and remain under their own terms.
+
+ESM-2 protein language model
+----------------------------
+Model: facebook/esm2_t30_150M_UR50D (exported to ONNX for the server).
+Source: https://github.com/facebookresearch/esm
+License: MIT.
+
+IPC / IPC2 protein datasets
+---------------------------
+The measured isoelectric points used for training and evaluation come from the
+Isoelectric Point Database releases:
+
+  - IPC_protein (Kozlowski 2016), Nucleic Acids Research 44(D1):D1115-D1121.
+  - IPC 2.0 (Kozlowski 2021), Nucleic Acids Research 49(W1):W285-W291.
+
+Please refer to the original publications and the database terms of use.
+
+PIP-DB and SWISS-2DPAGE
+-----------------------
+Two of the proteins in the bundled dataset originate from these databases;
+refer to their original publications and terms of use:
+
+  - PIP-DB: Bunkute et al., Bioinformatics 31(2), 295-296, 2015.
+  - SWISS-2DPAGE: https://world-2dpage.expasy.org/swiss-2dpage/
+
+Archived third-party predictions
+--------------------------------
+The predictions of pKALM, KaML-ESM2, PropKa, PypKa, DeepKa and IPC2.svr.19 under
+data/external/legacy/ are archived snapshots produced by those authors' tools and
+services. They are redistributed here only so that the comparison tables can be
+re-scored offline; all rights remain with their respective authors.

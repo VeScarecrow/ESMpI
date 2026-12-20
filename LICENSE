@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party attributions:
-
-This project uses the ESM-2 protein language model (facebook/esm), which is
-licensed under the MIT License. See https://github.com/facebookresearch/esm
-for details.
-
-The PIP-DB and SWISS-2DPAGE databases are used as data sources. Please refer
-to their original publications and terms of use:
-  - PIP-DB: Bunkute et al., Bioinformatics 31(2), 295-296, 2015
-  - SWISS-2DPAGE: https://world-2dpage.expasy.org/swiss-2dpage/

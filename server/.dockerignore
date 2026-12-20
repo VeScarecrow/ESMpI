@@ -4,6 +4,4 @@ tests/
 __pycache__/
 *.pyc
 .pytest_cache/
-# stale pre-ESMpI asset, referenced by no code (kept in the repo for history)
-assets/piesm_svr.npz
 .git/

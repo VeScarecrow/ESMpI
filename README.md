@@ -279,4 +279,5 @@ the preprint:
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). Third-party components and data sources keep their
+own terms; see [NOTICE](NOTICE).
